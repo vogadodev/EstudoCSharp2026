@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColecoesAvancadas", "Coleco
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsandoLINQ", "UsandoLINQ\UsandoLINQ.csproj", "{2B3A9C4E-F9F8-4BF3-96F4-BCA5ED602570}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PadroesDeProjetos", "PadroesDeProjetos\PadroesDeProjetos.csproj", "{92891CC5-8AB6-44CF-85B2-8D9D087A54E5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Variaveis", "Variaveis\Variaveis.csproj", "{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -23,10 +23,10 @@ Global
 		{2B3A9C4E-F9F8-4BF3-96F4-BCA5ED602570}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2B3A9C4E-F9F8-4BF3-96F4-BCA5ED602570}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2B3A9C4E-F9F8-4BF3-96F4-BCA5ED602570}.Release|Any CPU.Build.0 = Release|Any CPU
-		{92891CC5-8AB6-44CF-85B2-8D9D087A54E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{92891CC5-8AB6-44CF-85B2-8D9D087A54E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{92891CC5-8AB6-44CF-85B2-8D9D087A54E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{92891CC5-8AB6-44CF-85B2-8D9D087A54E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
