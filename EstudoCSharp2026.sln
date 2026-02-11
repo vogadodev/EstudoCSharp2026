@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsandoLINQ", "UsandoLINQ\Us
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Variaveis", "Variaveis\Variaveis.csproj", "{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AplicandoConhecimento.API", "AplicandoConhecimento.API\AplicandoConhecimento.API.csproj", "{5D579614-9568-4B9D-ABB5-2A59F11D6EDB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{94D60A07-A9DB-4BEF-90CD-EAD299A9FAE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D579614-9568-4B9D-ABB5-2A59F11D6EDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D579614-9568-4B9D-ABB5-2A59F11D6EDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D579614-9568-4B9D-ABB5-2A59F11D6EDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D579614-9568-4B9D-ABB5-2A59F11D6EDB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -103,19 +103,29 @@ class Program
         // Criando uma SortedList com chave string e valor int
         SortedList<string, int> produtos = new SortedList<string, int>();
         // Adicionando pares chave-valor à SortedList
-        produtos.Add("Arroz", 20);
         produtos.Add("Feijão", 15);
         produtos.Add("Macarrão", 10);
+        produtos.Add("Arroz", 20);       
+
         // Exibindo os elementos da SortedList (ordenados por chave)
         foreach (var produto in produtos)
         {
             Console.WriteLine($"{produto.Key}: {produto.Value}");
-
         }
-
+        Console.WriteLine();
 
         //#5 - SortedDictionary
+        //Automaticamente ordena a lista pela key
 
+        var listaPorID = new SortedDictionary<int, string>();
+        listaPorID.Add(1908, "José");
+        listaPorID.Add(1100, "Alberto");
+        listaPorID.Add(102, "Gilberto");
+        Console.WriteLine("Lista ordenada automaticamente pelo ##SortedDictionary");
+        foreach(KeyValuePair<int,string> nome in listaPorID)
+        {
+            Console.WriteLine($"ID: {nome.Key} Nome:{nome.Value} ");
+        }
 
 
 
@@ -134,7 +144,7 @@ class Program
         filaAtendimento.AddAtendimento(atendimentoDois);
         var atendimentoTres = new Atendimento() { Paciente = pacientes[2], DataAHoratendimento = DateTime.Now.AddMinutes(40), Prioridade = EPrioridade.Media };
         filaAtendimento.AddAtendimento(atendimentoTres);
-        Console.WriteLine("Processando Fila de atendimento por prioridade");
+        Console.WriteLine("Processando Fila de atendimento por prioridade com #SortedSet");
         foreach (var atendimento in filaAtendimento.ObterAtendimentos())
         {
             filaAtendimento.ProcessarAtendimento();
